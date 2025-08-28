@@ -1,0 +1,30 @@
+{% extends 'home.html' %}
+{% block content %}
+
+
+
+{% for event in events %}
+<table>
+  <td>
+
+ <div class="card-body">
+       <div class="card text-bg-Info  mb-3" style="width: 18rem;">
+
+           <h4 class="card-subtitle mb-2 text-body-secondary">{{event.event}}</h4>
+           <p class="card-text">{{event.discription}}</p>
+           <p class="card-text">{{ event.date}}</p>
+           <p class="card-text">{{ event.location}}</p>
+
+       </div>
+   </div>
+
+
+ </td>
+</table>
+
+
+
+
+
+{% endfor %}
+{% endblock %}
